@@ -14,6 +14,7 @@
 	todaysCalories: number,
 	log: [
 			{
+				uuid: uuidv4(),
 				time: Date(),
 				carbs: number,
 				protein: number
